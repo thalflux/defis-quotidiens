@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(160deg, #3a3f45, #1c1f23 70%);
+    font-family: Arial, sans-serif;
+}
+
+.compteur {
+    width: 90%;
+    max-width: 360px;
+    padding: 40px 30px;
+    background: linear-gradient(135deg, #2a0e02, #111a22 55%, #000000);
+    border: 1px solid rgba(255, 69, 0, 0.45);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+#valeur {
+    font-size: 6rem;
+    font-weight: bold;
+    color: white;
+    line-height: 1;
+}
+
+#message {
+    min-height: 20px;
+    color: orangered;
+    font-style: italic;
+}
+
+.btn {
+    display: flex;
+    gap: 10px;
+    width: 100%;
+}
+
+.adap {
+    flex: 1;
+    height: 48px;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    background: rgba(255, 255, 255, 0.06);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.adap:hover {
+    background: rgba(255, 255, 255, 0.16);
+}
+
+#plus {
+    background-color: orangered;
+    border-color: orangered;
+    font-weight: bold;
+}
+
+#plus:hover {
+    background-color: #ff7a3c;
+}
