@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes Défis</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1 class="title">MES DEFIS</h1>
+      <div class="accent-bar"></div>
+      <p class="subtitle">Un par jour. Un commit reel.</p>
+    </header>
+
+    <main>
+      <div class="toolbar">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">TOUS</button>
+          <button class="filter-btn" data-filter="code">CODE</button>
+          <button class="filter-btn" data-filter="web">WEB</button>
+        </div>
+        <p class="counter" id="counter">5 affiches</p>
+      </div>
+
+      <section class="grid" id="cards-grid">
+        <article class="card" data-category="code">
+          <span class="card-num">01</span>
+          <div class="card-content">
+            <h2 class="card-title">Analyseur MAC</h2>
+            <p class="card-tech">PYTHON</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="code">
+          <span class="card-num">02</span>
+          <div class="card-content">
+            <h2 class="card-title">Mot de passe</h2>
+            <p class="card-tech">JAVA</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="web">
+          <span class="card-num">03</span>
+          <div class="card-content">
+            <h2 class="card-title">Carte profil</h2>
+            <p class="card-tech">HTML/CSS</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="web">
+          <span class="card-num">04</span>
+          <div class="card-content">
+            <h2 class="card-title">Compteur</h2>
+            <p class="card-tech">JAVASCRIPT</p>
+          </div>
+        </article>
+
+        <article class="card" data-category="code">
+          <span class="card-num">05</span>
+          <div class="card-content">
+            <h2 class="card-title">Les notes</h2>
+            <p class="card-tech">C</p>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>HTML &middot; CSS &middot; JAVASCRIPT</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
